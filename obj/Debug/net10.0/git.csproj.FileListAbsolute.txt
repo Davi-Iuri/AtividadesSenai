@@ -12,3 +12,4 @@ C:\Users\User1\Desktop\git\obj\Debug\net10.0\refint\git.dll
 C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.pdb
 C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.genruntimeconfig.cache
 C:\Users\User1\Desktop\git\obj\Debug\net10.0\ref\git.dll
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.sourcelink.json

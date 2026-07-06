@@ -25,6 +25,6 @@ class Program
         }
 
         
-        Console.WriteLine($"\nSeu vetor tem {par} número(s) par(es).");
+        Console.WriteLine($"\nSeu vetor tem {par} número par");
     }
 }
