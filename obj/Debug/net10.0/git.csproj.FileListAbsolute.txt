@@ -1,0 +1,14 @@
+C:\Users\User1\Desktop\git\bin\Debug\net10.0\git.exe
+C:\Users\User1\Desktop\git\bin\Debug\net10.0\git.deps.json
+C:\Users\User1\Desktop\git\bin\Debug\net10.0\git.runtimeconfig.json
+C:\Users\User1\Desktop\git\bin\Debug\net10.0\git.dll
+C:\Users\User1\Desktop\git\bin\Debug\net10.0\git.pdb
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.AssemblyInfoInputs.cache
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.AssemblyInfo.cs
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.csproj.CoreCompileInputs.cache
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.dll
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\refint\git.dll
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.pdb
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\git.genruntimeconfig.cache
+C:\Users\User1\Desktop\git\obj\Debug\net10.0\ref\git.dll
